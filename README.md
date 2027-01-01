@@ -1,6 +1,6 @@
 # FileSure company search
 
-Use Node 22.12+ or Node 24. From the extracted project folder run `npm ci`, then `npm run dev`. Open the local URL printed by Vite. Run `npm test` for the CSV search tests and `npm run build` to produce the static site in dist. Serve it from the site root.
+Use Node 22.12+ or Node 24. From the extracted project folder run `npm ci`, then `npm run dev`. Open the local URL printed by Vite. Run `npm test` for the CSV search tests and `npm run build` to produce the static site in dist. Serve dist from the site root or a project subdirectory. For GitHub Pages, publish the contents of dist to the gh-pages branch and serve its root.
 
 ## Interview walkthrough
 

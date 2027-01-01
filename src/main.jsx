@@ -146,7 +146,7 @@ function App() {
   const input = useRef();
   const results = useRef();
   useEffect(() => {
-    fetch("/companies.csv")
+    fetch("./companies.csv")
       .then((res) => {
         if (!res.ok) throw Error();
         return res.text();
@@ -262,8 +262,8 @@ function App() {
     <>
       <header>
         <nav>
-          <a href="/" className="logo">
-            <img src="/logo.svg" alt="" />
+          <a href="./" className="logo">
+            <img src="./logo.svg" alt="" />
             FileSure
           </a>
           <button aria-label="Search tips" onClick={() => open("tips")}>
